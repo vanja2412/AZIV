@@ -15,7 +15,7 @@ Baza je preuzeta sa Kaggle stranice: https://www.kaggle.com/datasets/jacopoferre
 
 ## SQL upiti
 | # | Zahtev | Tema upita |
-|---|---|---|---|
+|---|---|---|
 | 1 | Prvih N torki | 10 najprodavanijih pesama |
 | 2 | Različiti tipovi spajanja | Prihod po žanru; pesme koje nikad nisu prodate |
 | 3 | Filtriranje pojedinačnih i agregiranih vrednosti | Računi iz 2024. za kupce iz SAD ili Kanade; zbir, broj i prosek računa po državi |
