@@ -14,7 +14,7 @@ Projekat ima dve kontrolne tačke, svaka na drugom skupu podataka:
 Baza je preuzeta sa Kaggle stranice: https://www.kaggle.com/datasets/jacopoferretti/chinook-music-database
 
 ## SQL upiti
-| # | Zahtev | Tema upita | Ključne tehnike |
+| # | Zahtev | Tema upita |
 |---|---|---|---|
 | 1 | Prvih N torki | 10 najprodavanijih pesama |
 | 2 | Različiti tipovi spajanja | Prihod po žanru; pesme koje nikad nisu prodate |
