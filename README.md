@@ -28,6 +28,8 @@ Baza je preuzeta sa Kaggle stranice: https://www.kaggle.com/datasets/jacopoferre
 | 10 | Pogled i materijalizacija | `CREATE VIEW` nad kompleksnijim upitom + `SELECT INTO`|
 
 ## Izveštaji (Report Builder)
+| Vrsta | Šta prikazuje	|	Izvoz |
+|---|---|---|
 | Tabelarni (tabular) | Izvestaj1_Tabular.rdl | KT1_Izvestaj1_Tabular.pdf |
 | Master–detail |Izvestaj2_master-detail.rdl | Izvestaj2_master-detail.csv |
 | Matrični | Izvestaj3_Matrica.rdl | Izvestaj3_Matrica.pdf |
